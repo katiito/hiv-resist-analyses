@@ -27,3 +27,12 @@ No patient-level data is redistributed in this repository. The analyses derive
 aggregate counts from public [Stanford HIV Drug Resistance Database](https://hivdb.stanford.edu/)
 exports, and ship only those aggregates. Each analysis README names the source
 and includes the script that regenerates the aggregate from it.
+
+## Licence and citation
+
+Code is released under the [MIT Licence](LICENSE). The aggregate counts in each
+analysis's `data/` directory are derived from the public
+[Stanford HIV Drug Resistance Database](https://hivdb.stanford.edu/); cite
+Stanford HIVDB alongside this repository when reusing them.
+
+To cite this repository, see [`CITATION.cff`](CITATION.cff).

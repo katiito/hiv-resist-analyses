@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "HIV RESIST: supporting analyses"
+abstract: >-
+  Analysis code and aggregate data supporting the ERC Consolidator Grant
+  proposal "Explaining and Predicting the Evolution of HIV Drug Resistance"
+  (HIV RESIST). Includes a sensitivity analysis asking whether variation in
+  mutation fitness cost changes which drug in an antiretroviral regimen is
+  predicted to lose activity first.
+type: software
+version: 1.0.0
+date-released: "2026-12-27"
+license: MIT
+authors:
+  - family-names: Atkins
+    given-names: Katherine E.
+    affiliation: University of Edinburgh
+keywords:
+  - HIV
+  - drug resistance
+  - evolutionary repeatability
+  - epistasis
+  - mutant selection window
+# Add once the repository is public and archived:
+#   repository-code: "https://github.com/<account>/hiv-resist-analyses"
+#   doi: "10.5281/zenodo.<id>"
+#   orcid under authors: "https://orcid.org/0000-0000-0000-0000"
+references:
+  - type: article
+    title: >-
+      Understanding patterns of HIV multi-drug resistance through models of
+      temporal and spatial drug heterogeneity
+    authors:
+      - family-names: Feder
+        given-names: Alison F.
+      - family-names: Harper
+        given-names: Kristin N.
+      - family-names: Brumme
+        given-names: Chanson J.
+      - family-names: Pennings
+        given-names: Pleuni S.
+    journal: eLife
+    volume: "10"
+    year: 2021
+    doi: 10.7554/eLife.69032
+  - type: article
+    title: >-
+      Antiretroviral dynamics determines HIV evolution and predicts therapy
+      outcome
+    authors:
+      - family-names: Rosenbloom
+        given-names: Daniel I. S.
+      - family-names: Hill
+        given-names: Alison L.
+      - family-names: Rabi
+        given-names: S. Alireza
+      - family-names: Siliciano
+        given-names: Robert F.
+      - family-names: Nowak
+        given-names: Martin A.
+    journal: Nature Medicine
+    volume: "18"
+    issue: "9"
+    start: 1378
+    end: 1385
+    year: 2012
+    doi: 10.1038/nm.2892
