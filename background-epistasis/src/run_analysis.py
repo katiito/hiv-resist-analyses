@@ -147,8 +147,8 @@ def figure(rows):
     fig.text(0.012, 0.846,
              f"Each simulation draws every drug's fitness cost from a Beta distribution with its published mean "
              f"and SD {SD_MAIN}.\n"
-             f"Drug and mutation parameters from Rosenbloom et al. 2012; model structure from Feder et al. 2021. "
-             f"{DRAWS:,} simulations per regimen. Where one marker is visible, the two coincide.",
+             f"Drug and mutation parameters from Rosenbloom et al. 2012; model structure from Feder et al. 2021.\n"
+             f"{DRAWS:,} simulations per regimen. Where only one marker is visible, the two coincide.",
              fontsize=9.3, color=TXT2, va="top", linespacing=1.5)
     handles = [plt.Line2D([], [], marker="o", ls="", ms=9, color=c) for c in (GREY, BLUE)]
     fig.legend(handles, ["Fitness cost fixed at published value", "Fitness cost varies"],
