@@ -1,4 +1,4 @@
-# HIV RESIST — supporting analyses
+# HIV RESIST supporting analyses
 
 Analysis code and data supporting the ERC Consolidator Grant proposal
 *Explaining and Predicting the Evolution of HIV Drug Resistance* (HIV RESIST),
