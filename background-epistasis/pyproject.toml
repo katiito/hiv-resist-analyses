@@ -1,0 +1,6 @@
+[project]
+name = "hiv-resist-background-epistasis"
+version = "1.0.0"
+description = "Does variation in mutation fitness cost change the predicted HIV resistance pathway?"
+requires-python = ">=3.11"
+dependencies = ["matplotlib>=3.8"]

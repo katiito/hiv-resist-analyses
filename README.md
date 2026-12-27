@@ -1,0 +1,29 @@
+# HIV RESIST — supporting analyses
+
+Analysis code and data supporting the ERC Consolidator Grant proposal
+*Explaining and Predicting the Evolution of HIV Drug Resistance* (HIV RESIST),
+Prof. Katherine E. Atkins, University of Edinburgh.
+
+Each directory is a self-contained analysis with its own README, inputs,
+code and outputs.
+
+| Analysis | Question | Cited in |
+|---|---|---|
+| [`background-epistasis/`](background-epistasis/) | Does variation in mutation fitness cost change which drug in a regimen loses activity first? | B1, *Background epistasis* |
+
+## Running anything here
+
+Every analysis runs on Python 3.11+ with `matplotlib` as the only non-standard
+dependency. With [uv](https://docs.astral.sh/uv/):
+
+```sh
+cd background-epistasis
+uv run --with matplotlib python src/run_analysis.py
+```
+
+## Data
+
+No patient-level data is redistributed in this repository. The analyses derive
+aggregate counts from public [Stanford HIV Drug Resistance Database](https://hivdb.stanford.edu/)
+exports, and ship only those aggregates. Each analysis README names the source
+and includes the script that regenerates the aggregate from it.
