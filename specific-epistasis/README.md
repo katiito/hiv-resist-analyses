@@ -135,6 +135,44 @@ Svicher et al., *Antimicrob Agents Chemother* 2005
 The `biswas` column in the shipped data is a different and narrower flag: pairs
 tabulated in Biswas et al. (PNAS 2024) figure 5B, which is 2 of the 12.
 
+### Sources cited in B1 for this point
+
+B1 does not claim a count. It says the strongest associations are concentrated
+in a few recognised clusters — the Q151M multi-nucleoside complex, the TAM-1
+pathway and its accessory mutations — for which laboratory studies document
+effects that depend on genetic background rather than adding independently.
+Two papers support that sentence directly, and both are laboratory work on
+purified or cloned enzymes:
+
+1. **Ueno, T., Shirasaka, T. & Mitsuya, H.** Enzymatic characterization of
+   human immunodeficiency virus type 1 reverse transcriptase resistant to
+   multiple 2′,3′-dideoxynucleoside 5′-triphosphates. *J. Biol. Chem.* **270**,
+   23605–23611 (1995).
+   [10.1074/jbc.270.40.23605](https://doi.org/10.1074/jbc.270.40.23605) ·
+   PMID 7559526 — the Q151M clause.
+2. **Girouard, M., Diallo, K., Marchand, B., McCormick, S. & Götte, M.**
+   Mutations E44D and V118I in the reverse transcriptase of HIV-1 play distinct
+   mechanistic roles in dual resistance to AZT and 3TC. *J. Biol. Chem.* **278**,
+   34403–34410 (2003).
+   [10.1074/jbc.M303528200](https://doi.org/10.1074/jbc.M303528200) ·
+   PMID 12819190 — the accessory-mutation clause. A correction was published at
+   *J. Biol. Chem.* **278**, 40416 (2003).
+
+A third is optional, and earns its place by also evidencing the order in which
+the complex is acquired:
+
+3. **Shirasaka, T. et al.** Emergence of human immunodeficiency virus type 1
+   variants with resistance to multiple dideoxynucleosides in patients receiving
+   therapy with dideoxynucleosides. *Proc. Natl Acad. Sci. USA* **92**,
+   2398–2402 (1995).
+   [10.1073/pnas.92.6.2398](https://doi.org/10.1073/pnas.92.6.2398) ·
+   PMID 7534421 — "the Q151M mutation developed first in vivo … followed by the
+   F116Y and F77L mutations".
+
+Yahi et al. (2000), above, is the better source for the TAM-1 pathway as an
+ordered cluster, but it is a sequence-database and structural-modelling study,
+so it does not belong under "laboratory studies" without widening that wording.
+
 **A caution on reading the headline.** "Only a third show evidence of linkage
 disequilibrium" is not the same as "two thirds are independent". 242 pairs
 (42%) are positively shown independent; 143 (25%) are simply unresolved.
