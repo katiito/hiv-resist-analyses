@@ -1,0 +1,6 @@
+claim,value_in_B1,value_computed,agrees
+historical regimens analysed,22,22,True
+drug pairs seen with 2+ companion drugs,,14,
+pairs whose order reverses with the third drug,0,0,True
+regimens containing lamivudine and zidovudine,7,7,True
+"of those, 3TC-before-AZT more common",7,7,True
