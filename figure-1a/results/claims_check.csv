@@ -1,0 +1,7 @@
+claim,value_in_B1,value_computed,agrees
+panels (one historical regimen each),10,10,True
+total patients,6698,6698,True
+smallest panel,83,83,True
+largest panel,1898,1898,True
+"most frequent nested combination, lowest (%)",87,87,True
+"most frequent nested combination, highest (%)",99,99,True

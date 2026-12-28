@@ -12,6 +12,7 @@ code and outputs.
 | [`background-epistasis/`](background-epistasis/) | Does variation in mutation fitness cost change which drug in a regimen loses activity first? | B1, *Background epistasis* |
 | [`specific-epistasis/`](specific-epistasis/) | How many pairs of resistance mutations remain associated once co-selection is controlled? | B1, *Specific epistasis* |
 | [`regimen-composition/`](regimen-composition/) | Does changing one drug in a regimen reverse the order in which the other two lose activity? | B1, *Specific epistasis* |
+| [`figure-1a/`](figure-1a/) | Which drugs had lost activity at treatment failure, under each historical regimen? | B1, Figure 1A |
 
 ## Running anything here
 
@@ -27,6 +28,9 @@ uv run --with pandas --with scipy python src/verify_claims.py
 
 cd ../regimen-composition
 uv run --with pandas --with scipy python src/verify_claims.py
+
+cd ../figure-1a
+uv run --with pandas python src/verify_claims.py
 ```
 
 ## Data
