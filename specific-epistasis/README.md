@@ -65,12 +65,75 @@ within-class, and they fall into recognised clusters: the Q151M complex
 mutations (M41L–L210W–T215Y, E44D), a protease pair (V82A–I54V), an NNRTI pair
 (V106M–F227L) and K65R–S68G.
 
-> **One claim in B1 is not settled by these data.** Whether each of those 12 is
-> a *documented non-additive* combination is a literature question, and this
-> repository does not answer it. The `biswas` column in the data flags only the
-> pairs tabulated in Biswas et al. (PNAS 2024) figure 5B, which is 2 of the 12
-> and a narrower criterion than the claim. Verify against the cited sources
-> before relying on the sentence.
+### Are those 12 documented non-additive combinations?
+
+This is a literature question rather than a property of the table, so it was
+checked separately, against two standards.
+
+**Standard 1: does the Stanford HIVdb algorithm score the combination
+non-additively?** The algorithm assigns individual mutation scores but also
+carries AND-combination rules, and those rules are what make it non-additive.
+Checked against the machine-readable algorithm file, HIVdb ASI version 10.2,
+ALGDATE 2026-04-26 (`https://cms.hivdb.org/prod/downloads/asi/HIVDB_latest.xml`,
+byte-identical to the `hivdb/hivfacts` GitHub mirror).
+
+**Standard 2: is there published experimental or mechanistic evidence of a
+non-additive interaction?**
+
+| Pair | HIVdb combination rule | Experimental evidence |
+|---|---|---|
+| Q151M + F116Y | 3-way only: `77L AND 116Y AND 151ML` | Ueno 1995 |
+| Q151M + F77L | 3-way only, as above | Ueno 1995 |
+| F116Y + F77L | 3-way only, as above | Ueno 1995 |
+| T215Y + L210W | pairwise: `210W AND 215FY => 10` | Yahi 2000 |
+| T215Y + M41L | pairwise: `41L AND 215FY => 10` | Yahi 2000 |
+| L210W + M41L | pairwise: `41L AND 210W => 5` | Yahi 2000 |
+| T215Y + E44D | 4-way only: `41L AND 44AD AND 210W AND 215FY` | Girouard 2003 |
+| E44D + M41L | 4-way only, as above | Girouard 2003 |
+| L210W + E44D | 4-way only, as above | Girouard 2003 |
+| S68G + K65R | pairwise: `65R AND 68GN => 5` (TDF) | Li 2020 |
+| V82A + I54V | pairwise: `54ALMSTV AND 82ACFLMST => 10`, six PI rules | **none found** |
+| V106M + F227L | **no rule contains both** | **none found** |
+
+**So "all 12" is too strong, on either standard.** Eleven of the twelve are in
+a HIVdb combination rule; V106M + F227L is not. The algorithm pairs residue 227
+only with V106I and V106A, for example doravirine
+`MAX(106I AND 227CLIVY => 15, 106A AND 227CL => 15)`; V106M is scored additively
+alongside F227L. Ten of the twelve have independent experimental support.
+
+Two further qualifications:
+
+- **The pairwise framing overstates six of them.** Only five pairs appear in a
+  genuine two-mutation rule. The three Q151M-complex pairs appear only inside
+  the three-way rule, and the three E44D pairs only inside the four-way rule, so
+  for those six the algorithm's non-additivity is conditional on the other
+  members of the larger combination also being present.
+- **V82A + I54V is not supported by the deep mutational scanning paper.** Zhang
+  et al. (2020) covered sites 54 and 82 but carried I54L, I54M, V82T and V82F —
+  not I54V or V82A — and named no 54–82 interaction. Its supportable general
+  claims are that 86.6% of pairwise interactions between resistance-associated
+  mutations are positive, with epistasis from −0.69 (M46I/L90M) to 2.34
+  (L76V/V82F). For V82A with I54V the support is the HIVdb rule and the
+  clustering reported by Svicher et al. (2005), not measured epistasis.
+
+Sources, via PubMed: Ueno, Shirasaka & Mitsuya, *J Biol Chem* 1995
+([10.1074/jbc.270.40.23605](https://doi.org/10.1074/jbc.270.40.23605)) — "a
+single mutation, Q151M … most profoundly reduced the sensitivity … Addition of
+other mutations to Q151M further reduced the sensitivity". Yahi et al.,
+*J Biomed Sci* 2000 ([10.1007/BF02253366](https://doi.org/10.1007/BF02253366)) —
+L210W always follows T215Y, Trp210 stabilising the Phe/Tyr215 interaction.
+Girouard et al., *J Biol Chem* 2003
+([10.1074/jbc.M303528200](https://doi.org/10.1074/jbc.M303528200)) — E44D raises
+3TC excision only in a background of M41L, D67N, L210W and T215Y. Li et al.,
+*BMC Infect Dis* 2020 ([10.1186/s12879-020-4836-z](https://doi.org/10.1186/s12879-020-4836-z))
+— S68G leaves susceptibility unchanged but improves the replication fitness of
+K65R mutants. Zhang et al., *PLoS Genet* 2020
+([10.1371/journal.pgen.1009009](https://doi.org/10.1371/journal.pgen.1009009)).
+Svicher et al., *Antimicrob Agents Chemother* 2005
+([10.1128/AAC.49.5.2015-2025.2005](https://doi.org/10.1128/AAC.49.5.2015-2025.2005)).
+
+The `biswas` column in the shipped data is a different and narrower flag: pairs
+tabulated in Biswas et al. (PNAS 2024) figure 5B, which is 2 of the 12.
 
 **A caution on reading the headline.** "Only a third show evidence of linkage
 disequilibrium" is not the same as "two thirds are independent". 242 pairs
