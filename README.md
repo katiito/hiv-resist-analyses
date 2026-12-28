@@ -10,15 +10,19 @@ code and outputs.
 | Analysis | Question | Cited in |
 |---|---|---|
 | [`background-epistasis/`](background-epistasis/) | Does variation in mutation fitness cost change which drug in a regimen loses activity first? | B1, *Background epistasis* |
+| [`specific-epistasis/`](specific-epistasis/) | How many pairs of resistance mutations remain associated once co-selection is controlled? | B1, *Specific epistasis* |
 
 ## Running anything here
 
-Every analysis runs on Python 3.11+ with `matplotlib` as the only non-standard
-dependency. With [uv](https://docs.astral.sh/uv/):
+Every analysis runs on Python 3.11+ and names its own dependencies in its
+README. With [uv](https://docs.astral.sh/uv/):
 
 ```sh
 cd background-epistasis
 uv run --with matplotlib python src/run_analysis.py
+
+cd ../specific-epistasis
+uv run --with pandas --with scipy python src/verify_claims.py
 ```
 
 ## Data

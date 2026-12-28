@@ -1,0 +1,13 @@
+claim,value_in_B1,value_computed,agrees
+pairs of DRMs tested,575,575,True
+positions the pairs are drawn from,40,40,True
+pairs with evidence of linkage disequilibrium,190,190,True
+of which positive (adjusted OR > 2),114,114,True
+of which negative (adjusted OR < 0.5),76,76,True
+LD pairs as a share of all tested (%),33,33,True
+"pairs shown independent (CI inside [0.5, 2])",242,242,True
+within-class share of LD pairs (%),,71,
+within-class share of all tested pairs (%),,47,
+strongest 12 pairs that are within-class,12,12,True
+within-class enrichment odds ratio,,4.48,
+within-class enrichment Fisher p,,5.222e-16,
